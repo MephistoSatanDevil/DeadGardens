@@ -69,7 +69,7 @@ END
 
 IF ~~ THEN BEGIN 22
 	SAY @617 /* He wants you to WHAT?! I've heard that undeath can corrupt and distort a spirit, but this... You cannot do this! Please, figure out some way to talk him out of it. Do not bother trying to fight him. Unlife has likely made him even more powerful, and even if you destroy him, his spirit will just reform later. Please talk to him. */ 
-		IF ~~ THEN DO ~SetGlobal("GGDGMQGG","GLOBAL",1) AddJournalEntry(@5100, QUEST) ~ EXIT
+		IF ~~ THEN DO ~SetGlobal("GGDGMQGG","GLOBAL",1) AddJournalEntry(@5102, QUEST) ~ EXIT
 END
 
 
